@@ -1,0 +1,84 @@
+<html>
+<head> 
+    <title>La Granja Del Oncle Pep</title>
+</head>
+
+<body>
+    <center><h2>La Granja Del Oncle Pep</h2></center>
+    <hr>
+    
+    En aquesta pàgina es presentaran els <b>animals exòtics </b> que té en la seva granja de l'oncle Pep.
+    <br><br>
+
+      <audio id="Miaudio"></audio>
+
+    <script> 
+    function reproduirAudio(src){
+        let audio = document.getElementById("Miaudio");
+        if (audio.src.includes(src) && !audio.paused){
+            audio.pause();
+            audio.currentTime = 0;
+        } else {
+            audio.src = src;
+            audio.play();
+        }
+    }
+    </script>
+
+    <table border="1" width="90%" bgcolor="C77258">
+        <thead>
+            <tr bgcolor="803E28">
+                <th colspan="5">ELS ANIMALS</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>
+                    <img src="dragon.jpg" onclick="reproduirAudio('dragon.mp3')" width="100%" style="cursor:pointer">
+                    <center>Drac</center>
+                </td>
+                <td>
+                    <img src="perro.jpg" onclick="reproduirAudio('perro.mp3')" width="100%" style="cursor:pointer">
+                    <center>cerver</center>
+                </td>
+                <td>
+                    <img src="fenix.jpg" onclick="reproduirAudio('fenix.mp3')" width="100%" style="cursor:pointer">
+                    <center>Fenix</center>
+                </td>
+                <td>
+                    <img src="kraken.jpeg" onclick="reproduirAudio('kraken.mp3')" width="100%" style="cursor:pointer">
+                    <center>Kraken </center>
+                </td>
+                <td>
+                    <img src="basilisco.jpg" onclick="reproduirAudio('basilisco.mp3')" width="100%" style="cursor:pointer">
+                    <center>basilisc</center>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <img src="aguila.jpg" onclick="reproduirAudio('aguila.mp3')" width="100%" style="cursor:pointer">
+                    <center>Grifo</center>
+                </td>
+                <td>
+                    <img src="leon.jpg" onclick="reproduirAudio('leon.mp3')" width="100%" style="cursor:pointer">
+                    <center> mantícora.</center>
+                </td>
+                <td>
+                    <img src="Unicornio.jpg" onclick="reproduirAudio('Unicornio.mp3')" width="100%" style="cursor:pointer">
+                    <center>unicorn</center>
+                </td>
+                <td>
+                    <img src="trex.jpg" onclick="reproduirAudio('trex.mp3')" width="100%" style="cursor:pointer">
+                    <center>T-Rex</center>
+                </td>
+                <td>
+                    <img src="Pterodactylus.jpeg" onclick="reproduirAudio('Pterodactylus.mp3')" width="100%" style="cursor:pointer">
+                    <center>Pterodactylus</center>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+  
+</body>
+</html>
